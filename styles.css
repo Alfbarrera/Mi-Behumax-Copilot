@@ -21,3 +21,11 @@
 .hero.hero-layered .hero-copy .btn{position:relative!important;z-index:3!important;white-space:normal}
 @media(max-width:430px){.hero.hero-layered{min-height:300px!important}.hero.hero-layered .hero-copy{width:76%!important;padding:23px 14px 24px 22px!important}.hero.hero-layered .hero-copy h1{font-size:26px!important;line-height:1.1}.hero.hero-layered .hero-copy p{font-size:13px!important;line-height:1.42}.hero.hero-layered .hero-machine img{height:104%!important;right:-105px!important;bottom:-18px!important;opacity:.70!important}.hero.hero-layered::after{background:linear-gradient(90deg,#172019 0%,#172019f8 38%,#172019de 65%,#17201940 92%,transparent 100%)}}
 @media(max-width:360px){.hero.hero-layered .hero-copy{width:83%!important}.hero.hero-layered .hero-machine img{right:-130px!important}.hero.hero-layered::after{background:linear-gradient(90deg,#172019 0%,#172019fc 55%,#172019ae 86%,transparent 100%)}}
+/* V8: true-alpha hero asset, seamless blend, mobile safe area */
+.hero.hero-layered{background:linear-gradient(120deg,#202921 0%,#171f19 50%,#101611 100%)!important;min-height:300px!important}
+.hero.hero-layered .hero-machine{z-index:0!important;inset:0!important;overflow:hidden!important}
+.hero.hero-layered .hero-machine img{height:108%!important;width:auto!important;right:0!important;bottom:-35px!important;opacity:.88!important;object-fit:contain!important;max-width:none!important;transform:none!important;filter:drop-shadow(0 10px 22px #0007)!important}
+.hero.hero-layered::after{z-index:1!important;background:linear-gradient(90deg,#1a231beF 0%,#1a231bd9 35%,#1a231b96 58%,#1a231b30 82%,transparent 100%)!important}
+.hero.hero-layered .hero-copy{z-index:2!important;width:65%!important}
+@media(max-width:430px){.hero.hero-layered{min-height:315px!important}.hero.hero-layered .hero-copy{width:79%!important;padding:24px 12px 24px 20px!important}.hero.hero-layered .hero-machine img{height:96%!important;right:-12px!important;bottom:-32px!important;opacity:.60!important}.hero.hero-layered::after{background:linear-gradient(90deg,#19221afc 0%,#19221af2 40%,#19221acc 65%,#19221a6a 88%,#19221a25 100%)!important}}
+@media(max-width:360px){.hero.hero-layered .hero-copy{width:84%!important}.hero.hero-layered .hero-machine img{height:90%!important;right:-25px!important;opacity:.52!important}}
